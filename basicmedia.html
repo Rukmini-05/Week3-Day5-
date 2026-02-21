@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basic Media Queries Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                background-color: lightgreen;
+                width: 95%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                background-color: lightcoral;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Basic Media Query Example</h2>
+        <p>
+            Resize the browser window to see the background color and size change 
+            for desktop, tablet, and mobile screens.
+        </p>
+    </div>
+
+</body>
+</html>

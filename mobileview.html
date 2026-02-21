@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mobile View Test</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            background-color: navy;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .menu {
+            width: 25%;
+            float: left;
+            background-color: lightgray;
+            padding: 20px;
+        }
+
+        .content {
+            width: 75%;
+            float: left;
+            padding: 20px;
+            background-color: lightblue;
+        }
+
+       
+        @media (max-width: 600px) {
+            .menu, .content {
+                width: 100%;
+                float: none;
+            }
+
+            .header {
+                background-color: darkred;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h2>Responsive Mobile Test</h2>
+    </div>
+
+    <div class="menu">
+        <p>Home</p>
+        <p>About</p>
+        <p>Services</p>
+        <p>Contact</p>
+    </div>
+
+    <div class="content">
+        <h3>Welcome to My Website</h3>
+        <p>
+            This layout changes when viewed on mobile screen.
+            On desktop, menu and content appear side by side.
+            On mobile, they stack vertically.
+        </p>
+    </div>
+
+</body>
+</html>
